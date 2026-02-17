@@ -2,7 +2,7 @@ import 'dart:io';
 import 'package:dio/dio.dart';
 import 'package:get_storage/get_storage.dart';
 import 'package:logger/logger.dart';
-import 'package:sauvik_clean/utils/pref_keys.dart';
+import 'package:sauvik_clean/core/utils/pref_keys.dart';
 import 'dio_provider.dart';
 import 'error_handlers.dart';
 import 'exceptions/base_exception.dart';

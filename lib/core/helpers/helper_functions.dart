@@ -4,7 +4,7 @@ import 'package:fluttertoast/fluttertoast.dart';
 import 'package:get/get.dart';
 // import 'package:get_device/get_device.dart';
 import 'package:get_storage/get_storage.dart';
-import 'package:sauvik_clean/utils/pref_keys.dart';
+import 'package:sauvik_clean/core/utils/pref_keys.dart';
 // import 'package:share_plus/share_plus.dart';
 import 'package:url_launcher/url_launcher.dart';
 

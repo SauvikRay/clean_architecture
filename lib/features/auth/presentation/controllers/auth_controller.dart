@@ -3,7 +3,7 @@ import 'package:get_storage/get_storage.dart';
 
 import '../../../../app/routes/app_routes.dart';
 import '../../../../core/base/base_controller.dart';
-import '../../../../utils/pref_keys.dart';
+import '../../../../core/utils/pref_keys.dart';
 import '../../domain/entities/action_result_entity.dart';
 import '../../domain/entities/auth_result_entity.dart';
 import '../../domain/usecases/forgot_password_use_case.dart';
@@ -63,9 +63,7 @@ class AuthController extends BaseController {
       return;
     }
 
-    _persistLogin(
-      token: result.user?.token ?? result.token ?? token,
-    );
+    _persistLogin(token: result.user?.token ?? result.token ?? token);
     pendingVerificationToken.value = '';
     Get.snackbar('Success', result.message);
     Get.offAllNamed(AppRoutes.home);
@@ -88,7 +86,8 @@ class AuthController extends BaseController {
   }
 
   void _handleAuthSuccess(AuthResultEntity result) {
-    final needsVerification = !(result.user?.emailVerify ?? result.emailVerify ?? false);
+    final needsVerification =
+        !(result.user?.emailVerify ?? result.emailVerify ?? false);
     final token = result.user?.token ?? result.token ?? '';
 
     if (needsVerification && token.isNotEmpty) {

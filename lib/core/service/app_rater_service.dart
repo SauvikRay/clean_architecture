@@ -3,7 +3,7 @@ import 'dart:developer';
 import 'package:flutter/foundation.dart';
 import 'package:get_storage/get_storage.dart';
 import 'package:in_app_review/in_app_review.dart';
-import 'package:sauvik_clean/utils/pref_keys.dart';
+import 'package:sauvik_clean/core/utils/pref_keys.dart';
 
 final _storage = GetStorage();
 

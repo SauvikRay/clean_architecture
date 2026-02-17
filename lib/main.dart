@@ -5,7 +5,7 @@ import 'package:get_storage/get_storage.dart';
 import 'app/bindings/initial_binding.dart';
 import 'app/routes/app_pages.dart';
 import 'app/routes/app_routes.dart';
-import 'utils/pref_keys.dart';
+import 'core/utils/pref_keys.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
